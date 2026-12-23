@@ -30,11 +30,16 @@ body::before{content:"";position:fixed;inset:0;z-index:-1;background:url("data:i
 .vid{display:block;width:100%;aspect-ratio:16/9;border:0;border-radius:12px;margin:8px 0}
 footer{padding-block:32px;text-align:center}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap">
+<style>body{font-size:17px}h1,h2,h3,header{font-family:Lalezar,Vazirmatn,Tahoma;font-weight:400}h1{font-size:clamp(38px,10vw,58px)}h2{font-size:30px}h3{font-size:24px;margin:4px 0}header{font-size:30px}
+article{box-shadow:0 8px 24px #0002;border-radius:24px}.btn{background:linear-gradient(135deg,#0f6e66,#3a1f5d);color:#fff;border-radius:99px}
+.tabs{display:flex;gap:10px;padding-top:8px}.tabs a{flex:1;text-align:center;text-decoration:none;font:21px Lalezar,Tahoma;padding:12px;border-radius:18px;color:var(--ink);background:var(--card);border-bottom:5px solid var(--mut)}
+.tabs a.on{background:linear-gradient(135deg,#ffb52e,#ff7a3d);color:#2b1200;border-color:#b4491c}.tabs a:active{transform:translateY(3px)}</style>
 </head>
 <body>
 <div class="w">
 <header><a href="index.html"><span class="brand"></span></a><a class="support">پشتیبانی</a></header>
-<div style="display:flex;gap:8px;padding-top:12px"><a class="btn" style="flex:1;text-align:center;opacity:.6" href="index.html">خانه</a><a class="btn" style="flex:1;text-align:center;" href="apps.html">آموزش وارد کردن کانفیگ</a></div>
+<div class="tabs"><a class="" href="index.html">🏠 خانه</a><a class="on" href="apps.html">📲 آموزش وارد کردن کانفیگ</a></div>
 <h1>برنامه‌ی مناسب دستگاهت را نصب کن</h1>
 <p>دستگاهت را انتخاب کن، برنامه را دانلود کن و لینک اشتراکت را داخلش وارد کن.</p>
 <nav></nav>

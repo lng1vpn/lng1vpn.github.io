@@ -38,31 +38,71 @@ footer{padding-block:32px;text-align:center}
 @keyframes s{5%,30%{opacity:1}35%,100%{opacity:0}}
 @media(prefers-reduced-motion:reduce){.intro{height:auto}.intro b{position:static;display:block;opacity:1;animation:none}}
 </style>
-</head>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lalezar&display=swap">
+<style>body{font-size:17px}h1,h2,h3,header{font-family:Lalezar,Vazirmatn,Tahoma;font-weight:400}h1{font-size:clamp(38px,10vw,58px)}h2{font-size:30px}h3{font-size:24px;margin:4px 0}header{font-size:30px}
+article{box-shadow:0 8px 24px #0002;border-radius:24px}.btn{background:linear-gradient(135deg,#0f6e66,#3a1f5d);color:#fff;border-radius:99px}
+.tabs{display:flex;gap:10px;padding-top:8px}.tabs a{flex:1;text-align:center;text-decoration:none;font:21px Lalezar,Tahoma;padding:12px;border-radius:18px;color:var(--ink);background:var(--card);border-bottom:5px solid var(--mut)}
+.tabs a.on{background:linear-gradient(135deg,#ffb52e,#ff7a3d);color:#2b1200;border-color:#b4491c}.tabs a:active{transform:translateY(3px)}</style>
+<style>html{scroll-behavior:smooth}body{padding-bottom:70px}</style></head>
 <body>
 <div class="w">
 <header><span>LNG VPN</span></header>
-<div style="display:flex;gap:8px;padding-top:12px"><a class="btn" style="flex:1;text-align:center;" href="index.html">خانه</a><a class="btn" style="flex:1;text-align:center;opacity:.6" href="apps.html">آموزش وارد کردن کانفیگ</a></div>
-<h1>سرویس V2Ray برای گوشی و کامپیوتر</h1>
-<p>سرویس را از ربات تلگرام بگیر، برنامه را نصب کن و لینک اشتراکت را وارد کن.</p>
-<a class="btn" href="https://t.me/vpnlng88_shop15_bot">خرید از ربات تلگرام</a>
-<video controls playsinline preload="metadata" src="intro.mp4" style="width:100%;max-height:70vh;margin:16px 0;border-radius:18px"></video>
-<h2>قیمت سرویست را حساب کن</h2>
+<div class="tabs"><a class="on" href="index.html">🏠 خانه</a><a class="" href="apps.html">📲 آموزش وارد کردن کانفیگ</a></div>
+<div style="background:linear-gradient(160deg,#141b46,#5b2463 60%,#c0492b);color:#fff;border-radius:28px;padding:28px 20px;text-align:center;margin-top:14px">
+<h1 style="margin:0">دریا باز است ⛵</h1><p style="color:#fff">کانفیگ آماده برای خودت، پنل فروش برای کسب‌وکارت.</p>
+<a class="btn" href="#buy" style="background:#ffb52e;color:#2b1200">خرید کانفیگ</a> <a class="btn" href="#panel" style="border:2px solid #fff;background:none">پنل نمایندگی</a></div>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0"><a href="#buy" style="text-decoration:none;color:var(--ink)"><article style="margin:0;text-align:center"><div style="font-size:34px">🚀</div><h3>کانفیگ آماده</h3></article></a><a href="#panel" style="text-decoration:none;color:var(--ink)"><article style="margin:0;text-align:center"><div style="font-size:34px">💼</div><h3>پنل فروش</h3></article></a><a href="#fun" style="text-decoration:none;color:var(--ink)"><article style="margin:0;text-align:center"><div style="font-size:34px">🎡</div><h3>تخفیف‌ها</h3></article></a><a href="apps.html" style="text-decoration:none;color:var(--ink)"><article style="margin:0;text-align:center"><div style="font-size:34px">📲</div><h3>آموزش اتصال</h3></article></a><a href="#trial" style="text-decoration:none;color:var(--ink)"><article style="margin:0;text-align:center"><div style="font-size:34px">🎁</div><h3>تست رایگان</h3></article></a><a href="#salesbot" style="text-decoration:none;color:var(--ink)"><article style="margin:0;text-align:center"><div style="font-size:34px">🤖</div><h3>ربات فروش</h3></article></a></div>
+<h2 id="buy">قیمت سرویست را حساب کن</h2>
 <article>
 <p>هر گیگ ۳٬۰۰۰ و هر روز ۲٬۰۰۰ تومان. هر کاربر اضافه ۲۰٪.</p>
 <label>حجم (گیگ) <input id="g" type="number" min="1" value="10"></label>
 <label>مدت (روز) <input id="d" type="number" min="1" value="30"></label>
 <label>تعداد کاربر <input id="u" type="number" min="1" value="1"></label>
-<label><input id="r" type="checkbox"> نماینده هستم (هر گیگ ۲٬۸۰۰)</label>
 <h2 id="price"></h2>
 <button class="btn" id="order">کپی سفارش و رفتن به ربات</button>
 </article>
 <h2>حجم باقی‌مانده</h2>
 <article><p>لینک اشتراکت را وارد کن تا صفحه‌ی مصرفت باز شود.</p><input id="sub" dir="ltr" placeholder="https://s.fllow.ir:2053/s/..."> <button class="btn" id="see">نمایش</button><p id="err"></p></article>
-<h2>گردونه‌ی شانس</h2>
-<article style="text-align:center"><h2 id="wheel">🎡</h2><button class="btn" id="spin">بچرخان</button><p>روزی یک بار. جایزه فقط برای خرید ۱۰ گیگ به بالا و با تأیید پشتیبانی.</p></article>
-<h2>بازی: صاعقه را بگیر</h2>
-<article><p id="score">۲۰ ثانیه وقت داری.</p><button class="btn" id="start">شروع</button><div id="field" style="position:relative;height:220px"><button id="bolt" hidden style="position:absolute;font-size:32px;border:0;background:none;cursor:pointer">⚡</button></div></article>
+<h2 id="api">API برای سایت و ربات شما</h2>
+<article><p>سایت یا ربات خودت را با API به سرویس LNG VPN وصل کن. برای دریافت کلید و راهنمای اتصال در ربات پیام بده.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">درخواست API</a></article>
+<h2 id="pay">پرداخت کارت‌به‌کارت</h2>
+<article><ol><li>مبلغ سفارش را با محاسبه‌گر حساب کن.</li><li>شماره کارت را از ربات بگیر.</li><li>مبلغ را واریز کن و عکس رسید را در ربات بفرست.</li><li>بعد از تأیید، سرویس یا شارژ پنل تحویل داده می‌شود.</li></ol><p>شماره کارت را فقط از ربات رسمی ما بگیر.</p></article>
+<h2 id="trial">🎁 تست رایگان</h2>
+<article class="top"><p>پیش از خرید، سرویس را روی گوشی و اینترنت خودت امتحان کن. تست را از ربات بگیر.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">دریافت تست رایگان</a></article>
+<h2 id="salesbot">🤖 ربات فروش اختصاصی: ماهی ۱۵۰٬۰۰۰ تومان</h2>
+<article class="top"><p>ربات با اسم و پروفایل دلخواه خودت ساخته می‌شود. در ربات و اشتراک هیچ اسمی از ما نیست. ساخت سرویس و تحویل لینک خودکار است و تو فقط رسیدها را بررسی می‌کنی.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">درخواست ربات فروش</a></article>
+<h2 id="maker">🛠 پنل کانفیگ‌ساز با برند خودت</h2>
+<article class="top"><p>سرویس مشتری‌ها را خودت و با اسم برند خودت بساز و مدیریت کن.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">درخواست پنل</a></article>
+<h2 id="pay">💳 روش پرداخت</h2>
+<article><p>فقط کارت‌به‌کارت. شماره‌ی کارت را داخل ربات بگیر و رسید را همان‌جا بفرست. به شماره‌ای که از جای دیگری رسیده واریز نکن.</p></article>
+<h2 id="fun">گردونه‌ی تخفیف</h2>
+<article style="text-align:center">
+<div style="position:relative;width:280px;max-width:100%;aspect-ratio:1;margin:auto">
+<div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);z-index:2;font-size:30px;color:#f2b134">▼</div>
+<canvas id="wheel" width="560" height="560" style="width:100%;border-radius:50%;transition:transform 4s cubic-bezier(.15,.8,.2,1)"></canvas>
+<button id="spin" style="position:absolute;inset:36%;border-radius:50%;border:4px solid #fff;background:#f2b134;color:#2b1d00;font:24px Lalezar;cursor:pointer">بچرخان</button></div>
+<h3 id="won"></h3><p>روزی یک بار. تخفیف‌ها جمع نمی‌شوند و با تأیید پشتیبانی اعمال می‌شوند.</p></article>
+<h2>چالش صاعقه</h2>
+<article style="text-align:center"><p>در ۲۰ ثانیه ۲۵ صاعقه بگیر و ۵٪ تخفیف ببر. زدن 💣 سه امتیاز کم می‌کند.</p>
+<p id="score"></p><div id="field" style="position:relative;height:320px;background:#141b46;border-radius:16px;overflow:hidden">
+<button id="start" class="btn" style="position:absolute;top:42%;left:50%;transform:translateX(-50%);border:0">شروع بازی</button>
+<button id="bolt" hidden>⚡</button><button id="bomb" hidden>💣</button></div></article>
+<h2>دوستانت را بیاور</h2>
+<article class="top"><h3>۲ مشتری جدید = ۵۰ گیگ رایگان 🎁</h3><p>هر دو باید مشتری تازه باشند و هر کدام حداقل ۲۰ گیگ خرید کنند. آیدی تلگرامشان را در ربات بفرست.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">ثبت معرفی</a></article>
+<h2 id="panel">پنل نمایندگی</h2>
+<article class="top"><h3>شارژ پنل: هر گیگ ۲٬۸۰۰ تومان</h3><p>فقط حجم حساب می‌شود.</p>
+<label>حجم شارژ (گیگ) <input id="pg" type="number" min="1" value="100"></label><h2 id="pp"></h2><button class="btn" id="charge">کپی درخواست شارژ و رفتن به ربات</button></article>
+<h2 style="text-align:center">🎓 آموزش نمایندگی</h2>
+<video controls playsinline preload="metadata" src="reseller.mp4" style="width:100%;border-radius:18px"></video>
+<article><h3>عمده بخر، با قیمت خودت بفروش</h3>
+<p>خیلی از کسب‌وکارها جنس را عمده می‌خرند و خرده می‌فروشند. تو هم می‌توانی همین کار را بکنی: حجم را عمده، هر گیگ ۲٬۸۰۰ تومان، بخر و با قیمتی که خودت تعیین می‌کنی بفروش.</p>
+<h3>چرا نمایندگی؟</h3>
+<p>با ربات اختصاصی (ماهی ۱۵۰٬۰۰۰ تومان) فروشگاه خودت را داری، با اسم و پروفایل دلخواهت. ساخت سرویس و تحویل لینک خودکار است و تو فقط رسیدها را بررسی می‌کنی.</p>
+<h3>یک مثال</h3>
+<p>۵۰۰ گیگ می‌خری: ۱٬۴۰۰٬۰۰۰ تومان. اگر همه را گیگی ۴٬۰۰۰ تومان بفروشی، ۲٬۰۰۰٬۰۰۰ تومان می‌گیری. بعد از کم کردن هزینه‌ی ربات، ۴۵۰٬۰۰۰ تومان برایت می‌ماند.</p>
+<p>این فقط مثال است و سود تضمینی نیست. اگر کم بفروشی، ممکن است هزینه‌ی ربات هم جبران نشود.</p>
+<h3>چطور شروع کنم؟</h3><ol><li>در ربات درخواست نمایندگی بده.</li><li>اسم و عکس پروفایل ربات خودت را بفرست.</li><li>پنلت را شارژ کن.</li><li>قیمت فروشت را تعیین کن و ربات را به مشتری‌ها معرفی کن.</li><li>رسیدها را بررسی و تأیید کن.</li></ol>
+<a class="btn" href="https://t.me/vpnlng88_shop15_bot">می‌خواهم نماینده شوم</a></article>
 
 <h2>چطور وصل شوم؟</h2>
 <article><ol><li>در ربات سرویست را انتخاب و سفارش بده.</li><li><a href="apps.html">برنامه‌ی دستگاهت را دانلود کن.</a></li><li>لینک اشتراک را در برنامه وارد کن و وصل شو.</li></ol></article>
@@ -75,29 +115,34 @@ footer{padding-block:32px;text-align:center}
 const BOT="https://t.me/vpnlng88_shop15_bot", $=i=>document.getElementById(i), fa=n=>n.toLocaleString("fa-IR");
 let order="";
 function calc(){
- const n=i=>Math.max(1,Math.floor(+$(i).value||1)), g=n("g"), d=n("d"), u=n("u"), rep=$("r").checked;
- const p=Math.round((g*(rep?2800:3000)+d*2000)*(1+0.2*(u-1)));
+ const n=i=>Math.max(1,Math.floor(+$(i).value||1)), g=n("g"), d=n("d"), u=n("u");
+ const p=Math.round((g*3000+d*2000)*(1+0.2*(u-1)));
  $("price").textContent=fa(p)+" تومان";
- order=`سفارش${rep?" نمایندگی":""}: ${g} گیگ، ${d} روز، ${u} کاربر، ${fa(p)} تومان`;
+ order=`سفارش: ${g} گیگ، ${d} روز، ${u} کاربر، ${fa(p)} تومان`;
 }
-["g","d","u","r"].forEach(i=>$(i).oninput=calc); calc();
+["g","d","u"].forEach(i=>$(i).oninput=calc); calc();
 $("order").onclick=()=>{navigator.clipboard?.writeText(order).catch(()=>{});location.href=BOT};
 $("see").onclick=()=>{const v=$("sub").value.trim();
  if(v.startsWith("https://s.fllow.ir:2053/s/"))location.href=v; else $("err").textContent="لینک اشتراک معتبر نیست. آن را کامل کپی کن."};
-const prizes=["پوچ","۳٪ تخفیف","پوچ","۱ گیگ هدیه","پوچ","۳٪ تخفیف","پوچ","۵٪ تخفیف"];
-$("spin").onclick=()=>{
- const day=new Date().toDateString(); let last;
- try{last=JSON.parse(localStorage.getItem("spin"))}catch(e){}
- if(last&&last.day===day){$("wheel").textContent="امروز: "+last.prize;return}
- const prize=prizes[Math.floor(Math.random()*prizes.length)];
- try{localStorage.setItem("spin",JSON.stringify({day,prize}))}catch(e){}
- let i=0;const t=setInterval(()=>{$("wheel").textContent=prizes[i++%8];if(i>24){clearInterval(t);$("wheel").textContent=prize}},80);
-};
-let score=0,timer;
-const move=()=>{$("bolt").style.left=Math.random()*85+"%";$("bolt").style.top=Math.random()*75+"%"};
-$("bolt").onclick=()=>{$("score").textContent="امتیاز: "+fa(++score);move()};
-$("start").onclick=()=>{score=0;clearTimeout(timer);$("score").textContent="امتیاز: ۰";$("bolt").hidden=false;move();
- timer=setTimeout(()=>{$("bolt").hidden=true;$("score").textContent="تمام شد! امتیاز تو: "+fa(score)},20000)};
+const P=["پوچ","۳٪","پوچ","۵٪","پوچ","۳٪","پوچ","۱۰٪"],c=$("wheel").getContext("2d"),S=Math.PI/4;
+function draw(){P.forEach((t,i)=>{c.beginPath();c.moveTo(280,280);c.arc(280,280,278,i*S-Math.PI/2,(i+1)*S-Math.PI/2);c.fillStyle=i%2?"#0f6e66":"#3a1f5d";c.fill();
+c.save();c.translate(280,280);c.rotate(i*S+S/2);c.fillStyle="#fff";c.font="44px Lalezar";c.textAlign="center";c.fillText(t,0,-205);c.restore()})}
+draw();document.fonts.load("44px Lalezar").then(draw);
+$("spin").onclick=()=>{const day=new Date().toDateString();let l;try{l=JSON.parse(localStorage.getItem("spin2"))}catch(e){}
+if(l&&l.day===day){$("won").textContent="نتیجه‌ی امروز: "+l.p;return}
+const i=Math.floor(Math.random()*8),p=P[i];try{localStorage.setItem("spin2",JSON.stringify({day,p}))}catch(e){}
+$("spin").disabled=true;$("wheel").style.transform=`rotate(${1800+360-(i*45+22.5)}deg)`;
+setTimeout(()=>{$("won").textContent=p==="پوچ"?"این بار پوچ شد. فردا دوباره بیا.":"برنده شدی: "+p+" تخفیف. از این صفحه عکس بگیر و در ربات بفرست."},4100)};
+let score=0,t1,t2;const jump=e=>{e.style.left=Math.random()*82+"%";e.style.top=Math.random()*80+"%"};
+const show=()=>$("score").textContent="امتیاز: "+fa(score)+" از ۲۵";
+["bolt","bomb"].forEach(i=>$(i).style.cssText="position:absolute;font-size:30px;border:0;background:none;cursor:pointer");
+$("bolt").onclick=()=>{score++;show();jump($("bolt"))};$("bomb").onclick=()=>{score-=3;show();jump($("bomb"))};
+$("start").onclick=()=>{score=0;show();["start"].forEach(i=>$(i).hidden=true);$("bolt").hidden=$("bomb").hidden=false;
+const go=()=>{jump($("bolt"));jump($("bomb"))};go();t1=setInterval(go,750);
+t2=setTimeout(()=>{clearInterval(t1);$("bolt").hidden=$("bomb").hidden=true;$("start").hidden=false;$("score").textContent=score>=25?"بردی! ۵٪ تخفیف. از این صفحه عکس بگیر و در ربات بفرست.":"امتیاز "+fa(score)+". دوباره تلاش کن."},20000)};
+const pc=()=>{const g=Math.max(1,Math.floor(+$("pg").value||1));$("pp").textContent=fa(g*2800)+" تومان";return g};$("pg").oninput=pc;pc();
+$("charge").onclick=()=>{const g=pc();navigator.clipboard?.writeText(`درخواست شارژ پنل: ${g} گیگ، ${fa(g*2800)} تومان`).catch(()=>{});location.href=BOT};
 </script>
+<nav style="position:fixed;top:auto;bottom:0;left:0;right:0;justify-content:center;background:var(--card);padding:8px;z-index:5;box-shadow:0 -4px 16px #0003"><a class="btn" href="#buy">🛒 خرید</a><a class="btn" href="https://t.me/vpnlng88_shop15_bot">✈️ ربات و پشتیبانی</a></nav>
 </body>
 </html>
