@@ -48,6 +48,11 @@ article{box-shadow:0 8px 24px #0002;border-radius:24px}.btn{background:linear-gr
 <div class="w">
 <header><span>LNG VPN</span></header>
 <div class="tabs"><a class="on" href="index.html">🏠 خانه</a><a class="" href="apps.html">📲 آموزش وارد کردن کانفیگ</a></div>
+<article class="top" id="acc"><h2>👤 حساب من</h2>
+<input id="uid" placeholder="آیدی تلگرام، یا اسمت"><input id="sub" dir="ltr" placeholder="لینک اشتراک">
+<p>اگر لینک را خودمان برایت فرستاده‌ایم و آیدی تلگرام نداری یا نمی‌دانی، اسمت را بنویس.</p>
+<button class="btn" id="login">ورود / ثبت‌نام</button><div id="info"></div></article>
+
 <div style="background:linear-gradient(160deg,#141b46,#5b2463 60%,#c0492b);color:#fff;border-radius:28px;padding:28px 20px;text-align:center;margin-top:14px">
 <h1 style="margin:0">دریا باز است ⛵</h1><p style="color:#fff">کانفیگ آماده برای خودت، پنل فروش برای کسب‌وکارت.</p>
 <a class="btn" href="#buy" style="background:#ffb52e;color:#2b1200">خرید کانفیگ</a> <a class="btn" href="#panel" style="border:2px solid #fff;background:none">پنل نمایندگی</a></div>
@@ -56,13 +61,11 @@ article{box-shadow:0 8px 24px #0002;border-radius:24px}.btn{background:linear-gr
 <article>
 <p>هر گیگ ۳٬۰۰۰ و هر روز ۲٬۰۰۰ تومان. هر کاربر اضافه ۲۰٪.</p>
 <label>حجم (گیگ) <input id="g" type="number" min="1" value="10"></label>
-<label>مدت (روز) <input id="d" type="number" min="1" value="30"></label>
+<label>مدت (روز) <select id="d" style="width:100%;padding:8px;font:inherit;border-radius:10px"><option value="10">10</option><option value="20">20</option><option selected value="30">30</option><option value="40">40</option><option value="50">50</option><option value="60">60</option><option value="70">70</option><option value="80">80</option><option value="90">90</option><option value="100">100</option><option value="110">110</option><option value="120">120</option><option value="130">130</option><option value="140">140</option><option value="150">150</option><option value="160">160</option><option value="170">170</option><option value="180">180</option></select></label>
 <label>تعداد کاربر <input id="u" type="number" min="1" value="1"></label>
 <h2 id="price"></h2>
 <button class="btn" id="order">کپی سفارش و رفتن به ربات</button>
 </article>
-<h2>حجم باقی‌مانده</h2>
-<article><p>لینک اشتراکت را وارد کن تا صفحه‌ی مصرفت باز شود.</p><input id="sub" dir="ltr" placeholder="https://s.fllow.ir:2053/s/..."> <button class="btn" id="see">نمایش</button><p id="err"></p></article>
 <h2 id="api">API برای سایت و ربات شما</h2>
 <article><p>سایت یا ربات خودت را با API به سرویس LNG VPN وصل کن. برای دریافت کلید و راهنمای اتصال در ربات پیام بده.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">درخواست API</a></article>
 <h2 id="pay">پرداخت کارت‌به‌کارت</h2>
@@ -75,20 +78,16 @@ article{box-shadow:0 8px 24px #0002;border-radius:24px}.btn{background:linear-gr
 <article class="top"><p>سرویس مشتری‌ها را خودت و با اسم برند خودت بساز و مدیریت کن.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">درخواست پنل</a></article>
 <h2 id="pay">💳 روش پرداخت</h2>
 <article><p>فقط کارت‌به‌کارت. شماره‌ی کارت را داخل ربات بگیر و رسید را همان‌جا بفرست. به شماره‌ای که از جای دیگری رسیده واریز نکن.</p></article>
-<h2 id="fun">گردونه‌ی تخفیف</h2>
-<article style="text-align:center">
-<div style="position:relative;width:280px;max-width:100%;aspect-ratio:1;margin:auto">
-<div style="position:absolute;top:-12px;left:50%;transform:translateX(-50%);z-index:2;font-size:30px;color:#f2b134">▼</div>
-<canvas id="wheel" width="560" height="560" style="width:100%;border-radius:50%;transition:transform 4s cubic-bezier(.15,.8,.2,1)"></canvas>
-<button id="spin" style="position:absolute;inset:36%;border-radius:50%;border:4px solid #fff;background:#f2b134;color:#2b1d00;font:24px Lalezar;cursor:pointer">بچرخان</button></div>
-<h3 id="won"></h3><p>روزی یک بار. تخفیف‌ها جمع نمی‌شوند و با تأیید پشتیبانی اعمال می‌شوند.</p></article>
-<h2>چالش صاعقه</h2>
-<article style="text-align:center"><p>در ۲۰ ثانیه ۲۵ صاعقه بگیر و ۵٪ تخفیف ببر. زدن 💣 سه امتیاز کم می‌کند.</p>
-<p id="score"></p><div id="field" style="position:relative;height:320px;background:#141b46;border-radius:16px;overflow:hidden">
-<button id="start" class="btn" style="position:absolute;top:42%;left:50%;transform:translateX(-50%);border:0">شروع بازی</button>
-<button id="bolt" hidden>⚡</button><button id="bomb" hidden>💣</button></div></article>
+<h2 id="fun">🎡 گردونه‌ی شانس</h2>
+<article style="text-align:center;background:radial-gradient(circle,#5b2463,#141b46);color:#fff">
+<div style="position:relative;width:290px;max-width:100%;aspect-ratio:1;margin:auto"><div style="position:absolute;top:-14px;left:50%;transform:translateX(-50%);z-index:2;font-size:36px;color:#fff">▼</div>
+<canvas id="wheel" width="600" height="600" style="width:100%;transition:transform 5s cubic-bezier(.12,.75,.15,1)"></canvas>
+<button id="spin" style="position:absolute;inset:37%;border-radius:50%;border:5px solid #fff;background:#ff7a3d;color:#fff;font:24px Lalezar;box-shadow:0 0 25px #ffb52e">بزن!</button></div>
+<h3 id="won"></h3></article>
+<h2>⛵ کشتی در طوفان</h2>
+<article><p>روی بازی بزن تا بپری (دو بار پشت هم هم می‌شود). ۶۰۰ امتیاز = ۵٪ تخفیف با تأیید پشتیبانی.</p><canvas id="game" width="640" height="360" style="width:100%;border-radius:16px;touch-action:manipulation;cursor:pointer"></canvas></article>
 <h2>دوستانت را بیاور</h2>
-<article class="top"><h3>۲ مشتری جدید = ۵۰ گیگ رایگان 🎁</h3><p>هر دو باید مشتری تازه باشند و هر کدام حداقل ۲۰ گیگ خرید کنند. آیدی تلگرامشان را در ربات بفرست.</p><a class="btn" href="https://t.me/vpnlng88_shop15_bot">ثبت معرفی</a></article>
+<article class="top"><h3>۳ مشتری جدید = ۵۰ گیگ رایگان 🎁</h3><p>لینک معرف مخصوصت بعد از ورود در «حساب من» نشان داده می‌شود. دوستت بعد از خرید باید از همان لینک وارد سایت شود.</p></article>
 <h2 id="panel">پنل نمایندگی</h2>
 <article class="top"><h3>شارژ پنل: هر گیگ ۲٬۸۰۰ تومان</h3><p>فقط حجم حساب می‌شود.</p>
 <label>حجم شارژ (گیگ) <input id="pg" type="number" min="1" value="100"></label><h2 id="pp"></h2><button class="btn" id="charge">کپی درخواست شارژ و رفتن به ربات</button></article>
@@ -122,27 +121,47 @@ function calc(){
 }
 ["g","d","u"].forEach(i=>$(i).oninput=calc); calc();
 $("order").onclick=()=>{navigator.clipboard?.writeText(order).catch(()=>{});location.href=BOT};
-$("see").onclick=()=>{const v=$("sub").value.trim();
- if(v.startsWith("https://s.fllow.ir:2053/s/"))location.href=v; else $("err").textContent="لینک اشتراک معتبر نیست. آن را کامل کپی کن."};
-const P=["پوچ","۳٪","پوچ","۵٪","پوچ","۳٪","پوچ","۱۰٪"],c=$("wheel").getContext("2d"),S=Math.PI/4;
-function draw(){P.forEach((t,i)=>{c.beginPath();c.moveTo(280,280);c.arc(280,280,278,i*S-Math.PI/2,(i+1)*S-Math.PI/2);c.fillStyle=i%2?"#0f6e66":"#3a1f5d";c.fill();
-c.save();c.translate(280,280);c.rotate(i*S+S/2);c.fillStyle="#fff";c.font="44px Lalezar";c.textAlign="center";c.fillText(t,0,-205);c.restore()})}
-draw();document.fonts.load("44px Lalezar").then(draw);
-$("spin").onclick=()=>{const day=new Date().toDateString();let l;try{l=JSON.parse(localStorage.getItem("spin2"))}catch(e){}
-if(l&&l.day===day){$("won").textContent="نتیجه‌ی امروز: "+l.p;return}
-const i=Math.floor(Math.random()*8),p=P[i];try{localStorage.setItem("spin2",JSON.stringify({day,p}))}catch(e){}
-$("spin").disabled=true;$("wheel").style.transform=`rotate(${1800+360-(i*45+22.5)}deg)`;
-setTimeout(()=>{$("won").textContent=p==="پوچ"?"این بار پوچ شد. فردا دوباره بیا.":"برنده شدی: "+p+" تخفیف. از این صفحه عکس بگیر و در ربات بفرست."},4100)};
-let score=0,t1,t2;const jump=e=>{e.style.left=Math.random()*82+"%";e.style.top=Math.random()*80+"%"};
-const show=()=>$("score").textContent="امتیاز: "+fa(score)+" از ۲۵";
-["bolt","bomb"].forEach(i=>$(i).style.cssText="position:absolute;font-size:30px;border:0;background:none;cursor:pointer");
-$("bolt").onclick=()=>{score++;show();jump($("bolt"))};$("bomb").onclick=()=>{score-=3;show();jump($("bomb"))};
-$("start").onclick=()=>{score=0;show();["start"].forEach(i=>$(i).hidden=true);$("bolt").hidden=$("bomb").hidden=false;
-const go=()=>{jump($("bolt"));jump($("bomb"))};go();t1=setInterval(go,750);
-t2=setTimeout(()=>{clearInterval(t1);$("bolt").hidden=$("bomb").hidden=true;$("start").hidden=false;$("score").textContent=score>=25?"بردی! ۵٪ تخفیف. از این صفحه عکس بگیر و در ربات بفرست.":"امتیاز "+fa(score)+". دوباره تلاش کن."},20000)};
 const pc=()=>{const g=Math.max(1,Math.floor(+$("pg").value||1));$("pp").textContent=fa(g*2800)+" تومان";return g};$("pg").oninput=pc;pc();
 $("charge").onclick=()=>{const g=pc();navigator.clipboard?.writeText(`درخواست شارژ پنل: ${g} گیگ، ${fa(g*2800)} تومان`).catch(()=>{});location.href=BOT};
 </script>
 <nav style="position:fixed;top:auto;bottom:0;left:0;right:0;justify-content:center;background:var(--card);padding:8px;z-index:5;box-shadow:0 -4px 16px #0003"><a class="btn" href="#buy">🛒 خرید</a><a class="btn" href="https://t.me/vpnlng88_shop15_bot">✈️ ربات و پشتیبانی</a></nav>
+<script>
+const API="https://lngvpn.ahmdlng388.workers.dev"; // آدرس Worker را اینجا بگذارید
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){}};
+const ref=new URLSearchParams(location.search).get("ref");if(ref)store("ref",ref);
+$("uid").value=store("uid")||"";$("sub").value=store("sub")||"";
+let ac;const beep=(f,d=.08,t=0,type="square")=>{ac=ac||new (window.AudioContext||webkitAudioContext)();const o=ac.createOscillator(),g=ac.createGain(),s=ac.currentTime+t;o.type=type;o.frequency.value=f;g.gain.setValueAtTime(.12,s);g.gain.exponentialRampToValueAtTime(.001,s+d);o.connect(g).connect(ac.destination);o.start(s);o.stop(s+d)};
+async function call(p){if(!API)throw "سرور حساب هنوز راه‌اندازی نشده";if(!$("uid").value.trim())throw "آیدی یا اسمت را بنویس";
+ const r=await(await fetch(API+p,{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({id:$("uid").value,sub:$("sub").value,ref:store("ref")})})).json();
+ if(r.error)throw r.error;store("uid",$("uid").value);store("sub",$("sub").value.trim());return r}
+const gb=n=>fa(Math.round(n/107374182.4)/10);
+function show(r){const left=r.total-r.used,pct=r.total?Math.min(100,r.used/r.total*100):0,days=r.expire?Math.ceil((r.expire-Date.now()/1000)/86400):null;
+ const low=(r.total&&(pct>=85||left<2147483648))||(days!==null&&days<=3);
+ $("info").innerHTML=`<h3>${r.total?gb(Math.max(0,left))+" گیگ مانده":"حجم نامحدود"}</h3><div style="height:16px;background:#8883;border-radius:9px;overflow:hidden"><div style="height:100%;width:${pct}%;background:${low?"#e5484d":"#0f9d8a"}"></div></div>
+ <p>مصرف: ${gb(r.used)} گیگ${days===null?"":" | "+(days>0?fa(days)+" روز مانده":"مهلت تمام شده")}</p>${low?`<a class="btn" href="${BOT}" style="background:#e5484d">⏳ همین حالا تمدید کن</a>`:""}
+ <p>لینک معرف تو:<br><b dir="ltr">${location.origin+location.pathname}?ref=${r.code}</b></p>`;
+ if(r.win)$("won").textContent=`آخرین جایزه: ${r.win.prize} | ${r.win.id} | ${r.win.time} | کد ${r.win.code}`}
+$("login").onclick=()=>{$("info").textContent="...";call("/login").then(show).catch(e=>$("info").textContent=String(e))};
+const P=["پوچ","۳٪","پوچ","۵٪","پوچ","۳٪","پوچ","۱۰٪"],w=$("wheel").getContext("2d"),C=["#ff5d73","#3a1f5d","#ffb52e","#0f9d8a","#7b5cff","#e5484d","#2f80ed","#f76b15"];
+function draw(){w.clearRect(0,0,600,600);P.forEach((t,i)=>{const a=i*Math.PI/4-Math.PI/2;w.beginPath();w.moveTo(300,300);w.arc(300,300,275,a,a+Math.PI/4);w.fillStyle=C[i];w.fill();w.save();w.translate(300,300);w.rotate(i*Math.PI/4+Math.PI/8);w.fillStyle="#fff";w.font="50px Lalezar";w.textAlign="center";w.fillText(t,0,-190);w.restore()});
+ for(let i=0;i<24;i++){const a=i*Math.PI/12;w.beginPath();w.arc(300+287*Math.cos(a),300+287*Math.sin(a),9,0,7);w.fillStyle=i%2?"#fff":"#ffd54a";w.fill()}}
+draw();document.fonts.load("50px Lalezar").then(draw);let turns=0;
+$("spin").onclick=async()=>{beep(1,.01);$("spin").disabled=true;try{const r=await call("/spin");turns+=2160;$("wheel").style.transform=`rotate(${turns-(r.index*45+22.5)}deg)`;
+ for(let i=0,t=0;t<4.8;i++){beep(700,.04,t);t+=.07+i*i*.00008}
+ setTimeout(()=>{show(r);if(P[r.index]==="پوچ")$("won").textContent="پوچ شد. فردا دوباره بیا.";else{[523,659,784,1047].forEach((f,i)=>beep(f,.3,i*.14,"triangle"))}},5100)}catch(e){$("won").textContent=String(e)}$("spin").disabled=false};
+const cv=$("game"),g=cv.getContext("2d");let y,vy,jumps,obs,score,run=false,speed,next,best=+store("best")||0;
+function emoji(e,x,yy,s){g.font=s+"px serif";g.textAlign="center";g.fillText(e,x,yy)}
+function frame(){const gr=g.createLinearGradient(0,0,0,360);gr.addColorStop(0,"#141b46");gr.addColorStop(1,"#c0492b");g.fillStyle=gr;g.fillRect(0,0,640,360);
+ if(run){score+=.2;speed=6+score/90;vy+=.8;y=Math.min(280,y+vy);if(y===280)jumps=0;
+  if(--next<0){const bird=score>150&&Math.random()<.35;obs.push({x:680,y:bird?180:285,e:bird?"🦅":Math.random()<.5?"🪨":"🦈"});next=45+Math.random()*45}
+  obs.forEach(o=>o.x-=speed);obs=obs.filter(o=>o.x>-40);
+  if(obs.some(o=>Math.abs(o.x-90)<38&&Math.abs(o.y-y)<38)){run=false;beep(110,.5,0,"sawtooth");best=Math.max(best,Math.floor(score));store("best",best)}}
+ g.fillStyle="#0f6e86";g.beginPath();g.moveTo(0,360);for(let x=0;x<=640;x+=20)g.lineTo(x,300+9*Math.sin(x/50+score/2));g.lineTo(640,360);g.fill();
+ obs.forEach(o=>emoji(o.e,o.x,o.y+14,44));emoji("⛵",90,y+16,56);
+ g.fillStyle="#fff";g.font="30px Lalezar";g.textAlign="center";g.fillText(`امتیاز ${fa(Math.floor(score))}  |  رکورد ${fa(best)}`,320,40);
+ if(!run)g.fillText(score>=600?"بردی! از صفحه عکس بگیر":"برای شروع بزن",320,150);else requestAnimationFrame(frame)}
+function jump(){if(!run){y=280;vy=0;jumps=0;obs=[];score=0;next=60;run=true;beep(660);requestAnimationFrame(frame)}else if(jumps<2){vy=-13;jumps++;beep(420+jumps*180)}}
+cv.onpointerdown=e=>{e.preventDefault();jump()};y=280;obs=[];score=0;frame();
+</script>
 </body>
 </html>

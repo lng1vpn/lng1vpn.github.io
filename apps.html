@@ -45,7 +45,7 @@ article{box-shadow:0 8px 24px #0002;border-radius:24px}.btn{background:linear-gr
 <nav></nav>
 <article class="top">
 <h2>وارد کردن خودکار لینک ساب</h2>
-<p>برنامه را نصب کن، لینک اشتراکت را اینجا بچسبان و روی اسم برنامه بزن.</p>
+<p>اگر در صفحه‌ی خانه وارد شده باشی، لینکت خودش اینجاست. وگرنه برنامه را نصب کن، لینک اشتراکت را اینجا بچسبان و روی اسم برنامه بزن.</p>
 <input id="sub" dir="ltr" placeholder="https://s.fllow.ir:2053/s/..." style="width:100%;padding:8px;font:inherit;border-radius:10px">
 <div class="dl" id="imp"></div><p id="msg"></p>
 <details><summary>آموزش وارد کردن از خود لینک ساب</summary>
@@ -148,5 +148,6 @@ b.onclick=()=>{const v=document.getElementById("sub").value.trim(),m=document.ge
 if(!v.startsWith("https://s.fllow.ir:2053/s/")){m.textContent="اول لینک اشتراک را کامل وارد کن.";return}
 m.textContent="اگر برنامه باز نشد، طبق آموزش دستی وارد کن.";location.href=links[n](v)};box.appendChild(b)});
 </script>
+<script>try{document.getElementById("sub").value=localStorage.getItem("sub")||""}catch(e){}</script>
 </body>
 </html>
